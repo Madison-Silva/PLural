@@ -1,52 +1,172 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Entrar - Plural</title>
-  <link rel="stylesheet" href="css/entra.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+  <title>Plurall</title>
 </head>
+
 <body>
-  <!-- Cabeçalho -->
-  <header class="header">
-    <div class="logo-area">
-      <a href="index.html">
-      <img src="img/WhatsApp Image 2025-07-21 at 21.18.09 copy.jpeg" alt="Plural" class="logo">
-      </a>
-    </div>
-    <nav class="menu">
-      <a href="#">Atividades</a>
-      <a href="#">Planos</a>
-      <a href="#">Sugestão com IA</a>
-    </nav>
-    <div class="auth-buttons">
-      <a href="entra.html" class="link-login">Entrar</a>
-      <a href="cadastro.html" class="btn-inscrever">Inscrever-se</a>
+  <!-- Cabeçalho / Navbar -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <!-- Logo -->
+      <div class="logo" aria-label="Logo Plurall">
+        <img src="img/WhatsApp Image 2025-07-21 at 21.18.09 copy.jpeg" alt="Logo da empresa" class="logo-img small">
+
+      </div>
+
+      <!-- Menu principal -->
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="#ativiade">Atividades</a>
+        <a href="plano.html">Planos</a>
+      </nav>
+
+      <!-- Ações de autenticação -->
+      <div class="auth-actions" role="navigation" aria-label="Ações de autenticação">
+        <a href="entra.html" class="btn ghost">Entrar</a>
+        <a href="cadastro.html" class="btn primary">Inscrever-se</a>
+      </div>
     </div>
   </header>
 
-  <!-- Área central -->
-  <main class="login-container">
-    <div class="login-card">
-      <h1>Bem-vindo(a) de volta!</h1>
-      <p class="subtitle">Entre na sua conta para continuar.</p>
+  <!-- Conteúdo principal -->
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-label="Seção de apresentação" role="region">
+      <div class="container hero-content">
+        <h1>Plurall: Diferentes mentes, infinitas possibilidades</h1>
+        <p>
+          Plataforma com centenas de atividades escolares adaptadas para TDAH, TEA, Dislexia e outras necessidades.
+          Feito por especialistas, para pais e professores.
+        </p>
+        <div class="cta-row">
+          <a href="#ativiade">
+          <button class="btn primary"
+           type="button">Explorar Atividades</button>
+          </a>
+          <a href="plano.html">
+          <button class="btn outline" type="button" o>Nossos Planos</button>
+          </a>
+        </div>
+      </div>
+    </section>
 
-      <form id="loginForm">
-        <label for="email">E-mail</label>
-        <input type="email" id="email" placeholder="seu@email.com" required>
+    <!-- Como funciona -->
+    <section class="how-it-works" aria-label="Como funciona" role="region">
+      <div class="container">
+        <h2>Como Funciona?</h2>
+        <p>Em três passos simples, você tem acesso ilimitado a um mundo de aprendizado inclusivo.</p>
+        <div class="steps" aria-label="Passos para usar a plataforma">
+          <div class="step">
+            <div class="step-icon" aria-label="Passo 1">1</div>
+            <h3>Escolha seu Plano</h3>
+            <p>Selecione a assinatura que melhor atende às suas necessidades.</p>
+          </div>
+          <div class="step">
+            <div class="step-icon" aria-label="Passo 2">2</div>
+            <h3>Acesse o Catálogo</h3>
+            <p>Navegue por centenas de atividades, filtrando por categoria, habilidade ou idade.</p>
+          </div>
+          <div class="step">
+            <div class="step-icon" aria-label="Passo 3">3</div>
+            <h3>Baixe e Imprima</h3>
+            <p>Faça o download das atividades e use em casa ou na sala de aula.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <label for="senha">Senha</label>
-        <input type="password" id="senha" required>
+    <!-- Categorias -->
+    <section class="categories" id="ativiade" aria-label="Nossas Categorias" role="region">
+      <div class="container">
+        <h2>Nossas Categorias</h2>
+        <p>Atividades criadas por especialistas <br> para apoiar o desenvolvimento em diversas áreas.</p>
+        <div class="cards" role="list">
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-label="Autismo">Autismo</div>
+            <div class="img-autismo" aria-label="Preview de atividade">
+            <img src="img/WhatsApp Image 2025-08-14 at 00.16.08.jpeg" alt="Preview da atividade">
+            </div>
+            <h4>Ligue a Letra ao Desenho</h4>
+            <p>Associe a letra inicial ao desenho correspondente.</p>
+            <a class="btn download" href="atividade-pdf/autista.zip" role="button">Baixar</a>
+          </article>
 
-        <button type="submit" class="btn-entrar">Entrar</button>
-      </form>
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-label="TDAH">TDAH</div> 
+            
+            <div class="card-tdah" aria-label="Preview de atividade">
+            <img src="img/🎯 Direct Hit Emoji.jpg" alt="Preview da atividade">
+            </div>
 
-      <p class="register-text">
-        Não tem uma conta? <a href="cadastro.html">Inscreva-se</a>
-      </p>
-    </div>
+            <h4>Labirinto Animado</h4>
+            <p>Aja focar e se divertir com um labirinto.</p>
+            <a class="btn download" href="atividade-pdf/tdah.zip" role="button">Baixar</a>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-label="Dislexia">Dislexia</div>
+           
+            <div class="card-dislexia" aria-label="Preview de atividade">
+           <img src="img/pastel green icon.jpg" alt="Preview da atividade">
+            </div>
+
+            <h4>Caça-Palavras Mágicas</h4>
+            <p>Fortaleça a consciência fonológica com palavras que se movem.</p>
+            <a class="btn download" href="#" role="button">Baixar</a>
+          </article>
+
+          <article class="card" role="listitem"> <!--modificar1-->
+            <div class="card-icon" aria-label="Autismo">Socio emocional</div>
+            <div class="img-autismo" aria-label="Preview de atividade">
+            <img src="img/WhatsApp Image 2025-09-05 at 01.42.06.jpeg" alt="Preview da atividade">
+            </div>
+            <h4>===</h4>
+            <p>====.</p>
+            <a class="btn download" href="#" role="button">Baixar</a>
+          </article>
+
+          <article class="card" role="listitem"> <!--modificar2-->
+            <div class="card-icon" aria-label="Autismo">Deficiência Intelectual</div>
+            <div class="img-autismo" aria-label="Preview de atividade">
+            <img src="img/18a4b4e8-c7f8-4efd-906a-585ca719e8c8.jpg" alt="Preview da atividade">
+            </div>
+            <h4>===</h4>
+            <p>====</p>
+            <a class="btn download" href="#" role="button">Baixar</a>
+          </article>
+
+          <article class="card" role="listitem">
+            <div class="card-icon" aria-label="TDAH">Leitura</div> 
+            
+            <div class="card-tdah" aria-label="Preview de atividade">
+            <img src="img/feliz fofa desenho animado escola crianças_feliz crianças estudando e Aprendendo.jpg" alt="Preview da atividade">
+            </div>
+
+            <h4>Viaja nas leituras &#x1F680;</h4>
+            <p>Viver a aventura nos grandes desafios da leitura.</p>
+            <a class="btn download" href="atividade-pdf/livro.zip" role="button">Baixar</a>
+          </article>
+
+
+
+        </div>
+      </div>
+    </section>
   </main>
 
-  <script src="script.js"></script>
+  <!-- Rodapé -->
+<a href="https://www.instagram.com/seu_usuario/" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" 
+       alt="Instagram" width="40" height="40">
+</a>
+      </nav>
+    </div>
+  </footer>
+  
 </body>
+
 </html>
